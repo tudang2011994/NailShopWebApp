@@ -2,6 +2,12 @@ import DealItem from '@/components/DealItem';
 import Navbar from "@/components/Navbar";
 import clsx from "clsx";
 
+export const metadata = {
+  title: "Deals & Specials",
+  description: "Current deals and specials at Bee You Nail & Spa in El Cajon, near La Mesa.",
+  alternates: { canonical: "/deals" },
+};
+
 const DealsPage = () => {
   const deals = [
     {

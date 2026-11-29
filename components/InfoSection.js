@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { BOOKING_URL } from "@/lib/links";
 
 export default function InfoSection() {
   const items = [
@@ -6,7 +7,7 @@ export default function InfoSection() {
       image: "/images/nails1.jpg",
       title: "Booking Our Service",
       icon: "💎",
-      link: "https://app.squareup.com/appointments/book/z3cutw95ioa0kc/LJWTNTQ6EXXFA/start",
+      link: BOOKING_URL,
       description: "Book our nail services easily through our online booking system.",
       altText: "Image showing the booking service for nail treatments"
     },

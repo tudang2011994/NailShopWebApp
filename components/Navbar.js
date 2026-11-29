@@ -1,5 +1,6 @@
 'use client';
 import { useState } from 'react';
+import { BOOKING_URL } from "@/lib/links";
 import Image from 'next/image';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faInstagram } from '@fortawesome/free-brands-svg-icons';
@@ -21,7 +22,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         {/* Brand Name */}
         <a href="/" aria-label="Home" className="flex items-center gap-3">
-          <Image src="/images/logo.png" alt="Logo" width={48} height={48} />
+          <Image src="/images/logo.png" alt="Bee You Nail & Spa logo" width={48} height={48} />
           <div>
             <div className={`text-3xl font-extrabold ${gfsDidot.className}`}>Bee You</div>
             <div className={`text-3xl font-semibold ${gfsDidot.className}`}>Nail & Spa</div>
@@ -44,7 +45,7 @@ export default function Navbar() {
         {/* Desktop Action Buttons */}
         <div className="hidden md:flex items-center gap-4">
           <a
-            href="https://app.squareup.com/appointments/book/z3cutw95ioa0kc/LJWTNTQ6EXXFA/start"
+            href={BOOKING_URL}
             target="_blank"
             rel="noopener noreferrer"
             className={`px-4 py-2 border-2 border-[#5C4033] ${brown} rounded-lg hover:bg-[#5C4033] hover:text-white transition duration-300`}
@@ -58,9 +59,10 @@ export default function Navbar() {
             Call Now
           </a>
           <a
-            href="https://www.instagram.com/nailspaelmsford/"
+            href="https://www.instagram.com/beeyounailandspa/"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="Instagram"
             className={`${brown} hover:opacity-70 transition duration-300`}
           >
             <FontAwesomeIcon icon={faInstagram} size="2x" />
@@ -124,7 +126,7 @@ export default function Navbar() {
             INFO + POLICIES
           </a>
           <a
-            href="https://app.squareup.com/appointments/book/z3cutw95ioa0kc/LJWTNTQ6EXXFA/start"
+            href={BOOKING_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="block text-center px-4 py-2 border-2 border-white text-white rounded-lg hover:bg-white hover:text-[#5C4033] transition duration-300"
@@ -141,6 +143,7 @@ export default function Navbar() {
             href="https://www.instagram.com/beeyounailandspa/"
             target="_blank"
             rel="noopener noreferrer"
+            aria-label="Instagram"
             className="block text-center text-white hover:text-yellow-200 transition duration-300"
           >
             <FontAwesomeIcon icon={faInstagram} size="2x" />

@@ -12,7 +12,9 @@ export default {
         foreground: "var(--foreground)",
       },
       fontFamily: {
-        playfair: ['"Playfair Display"', 'serif'],
+        // Loaded with next/font in app/layout.js, which gives the font a generated name via this variable
+        playfair: ['var(--font-playfair)', 'serif'],
+        inter: ['var(--font-inter)', 'sans-serif'],
       },
     },
   },

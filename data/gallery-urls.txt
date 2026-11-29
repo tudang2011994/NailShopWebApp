@@ -1,0 +1,24 @@
+# One direct image URL per line. Lines starting with # are ignored.
+# Add links by hand, or collect them from a web page: npm run collect -- https://your-site.com/gallery
+# Then run: npm run gallery
+#
+# Test photos from Wikimedia Commons (free license) - replace with your salon's own photos later
+https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Acrylic_nail_art_with_crystal.jpg/960px-Acrylic_nail_art_with_crystal.jpg
+https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/French_tip_nail_art.jpg/960px-French_tip_nail_art.jpg
+https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Swirly_purple_konad_nail_art.jpg/960px-Swirly_purple_konad_nail_art.jpg
+
+# From https://commons.wikimedia.org/wiki/Category:Nail_art (2026-11-24)
+https://res.cloudinary.com/lgiuimqr/image/upload/v1795553776/cruella-nails.jpg
+https://res.cloudinary.com/lgiuimqr/image/upload/v1795553775/abloominggelmanicure-a5d609edcafe42758d56a4a72a732065.jpg
+https://res.cloudinary.com/lgiuimqr/image/upload/v1795553774/cfa03801-0011-4a5f-8a0a-e4e57bf19ce7.webp
+https://res.cloudinary.com/lgiuimqr/image/upload/v1795553773/0100e711f71f8094b393f594f572b9ba.jpg
+https://res.cloudinary.com/lgiuimqr/image/upload/v1795553772/AI-nail-design-created-using-ChatGPT.jpg
+https://res.cloudinary.com/lgiuimqr/image/upload/v1795553771/d092e776daa6f3199fa3eeefe5e21b8c.jpg
+https://res.cloudinary.com/lgiuimqr/image/upload/v1795553770/winter-sweater-blue-nails.jpg
+https://res.cloudinary.com/lgiuimqr/image/upload/v1795553770/SnapInsta.to_784242571_18127821244814029_938321774385318045_n.jpg
+https://res.cloudinary.com/lgiuimqr/image/upload/v1795553769/5LKHPEcVegny4vAtbNBLYU-1440-80.jpg
+https://res.cloudinary.com/lgiuimqr/image/upload/v1795553768/il_570xN.2624741163_2ze1.jpg
+https://res.cloudinary.com/lgiuimqr/image/upload/v1795553767/641ec6306d0e5162b70f59cae68b26d8.jpg
+https://res.cloudinary.com/lgiuimqr/image/upload/v1795553766/wedding-nail-design-trends-2026-1-563x1024.jpg
+https://res.cloudinary.com/lgiuimqr/image/upload/v1795553766/elegant-colorful-flower-nail-designs-on-simple-pastel-pink-nails-thumb.jpg
+https://res.cloudinary.com/lgiuimqr/image/upload/v1795553765/ombre-pink-purple-monarch-wing-butterfly-nails-design-ideas-thumb.jpg

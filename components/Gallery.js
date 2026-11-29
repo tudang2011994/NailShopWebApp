@@ -4,7 +4,10 @@ import { useEffect } from 'react';
 
 export default function FollowJourney() {
   useEffect(() => {
+    // Only add the Curator script once, even if this section is shown again
+    if (document.getElementById('curator-script')) return;
     const script = document.createElement('script');
+    script.id = 'curator-script';
     script.src = 'https://cdn.curator.io/published/67ce8903-93a1-4bcf-9ac5-1ff00f7bb57d.js';
     script.async = true;
     document.body.appendChild(script);

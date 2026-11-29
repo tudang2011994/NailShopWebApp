@@ -50,27 +50,29 @@ export default function Menu() {
   return (
     <div className="w-full">
       <Navbar />
-      <div className="bg-[rgb(250,246,242)] min-h-screen flex">
-        <div className="w-1/4 bg-white p-4">
-          <div className="flex flex-col items-start">
+      {/* Phones: category tabs in a row you can swipe. Computers: sidebar on the left. */}
+      <div className="bg-[rgb(250,246,242)] min-h-screen flex flex-col md:flex-row">
+        <div className="md:w-1/4 bg-white p-2 md:p-4">
+          <div className="flex md:flex-col gap-1 overflow-x-auto md:items-start">
             {Object.keys(menuData).map((category) => (
-              <span
+              <button
                 key={category}
-                className={`px-4 py-2 my-2 cursor-pointer ${
+                type="button"
+                className={`px-4 py-2 md:my-2 whitespace-nowrap cursor-pointer ${
                   selectedCategory === category
                     ? "text-blue-500 font-bold bg-blue-100 rounded-lg"
                     : "text-gray-700"
                 }`}
                 onClick={() => setSelectedCategory(category)}
-                role="button"
+                aria-pressed={selectedCategory === category}
                 aria-label={`Select ${category.charAt(0).toUpperCase() + category.slice(1)} category`}
               >
                 {category.charAt(0).toUpperCase() + category.slice(1)}
-              </span>
+              </button>
             ))}
           </div>
         </div>
-        <div className="w-3/4 p-8">
+        <div className="md:w-3/4 p-4 md:p-8">
           <div className="flex flex-col items-center">
             <img
               src={menuData[selectedCategory].image}
