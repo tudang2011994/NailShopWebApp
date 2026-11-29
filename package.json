@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "gallery": "node --env-file=.env.local scripts/build-gallery.mjs",
-    "collect": "node scripts/collect-images.mjs"
+    "collect": "node scripts/collect-images.mjs",
+    "upload": "node --env-file=.env.local scripts/upload-photos.mjs"
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.0.0",

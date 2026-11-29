@@ -1,6 +1,6 @@
 'use client';
 import { useState, useRef, useEffect } from "react";
-import { FLOW, START, nextStep, designRequest, AFTER_DESIGN, AFTER_ANSWER } from "@/lib/chatFlow";
+import { FLOW, START, nextStep, designRequest, pinterestButton, AFTER_DESIGN, AFTER_ANSWER } from "@/lib/chatFlow";
 
 // A bot message for a step of the clickable menu
 function stepMessage(id) {
@@ -70,7 +70,7 @@ export default function ChatWidget() {
     setChoices(updated);
 
     if (option.search) {
-      askAI(designRequest(updated), AFTER_DESIGN);
+      askAI(designRequest(updated), [...AFTER_DESIGN, pinterestButton(updated)]);
       return;
     }
     const id = nextStep(option, updated);
@@ -127,7 +127,7 @@ export default function ChatWidget() {
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                           src={src}
-                          alt="Nail design from our gallery"
+                          alt="Nail design idea"
                           loading="lazy"
                           onLoad={() => bottomRef.current?.scrollIntoView({ behavior: "smooth" })}
                           className="w-full h-28 object-cover rounded-lg border"
