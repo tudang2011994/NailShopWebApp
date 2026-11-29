@@ -1,12 +1,22 @@
 "use client";
+import Image from 'next/image';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faInstagram, faYelp, faGoogle } from '@fortawesome/free-brands-svg-icons';
 import { SITE_URL, BOOKING_URL, MAPS_URL, INSTAGRAM_URL, YELP_URL } from "@/lib/links";
 
 export default function ContactSection() {
   return (
-    <div className="bg-cover bg-center bg-no-repeat text-center py-20 flex justify-center items-center min-h-screen" 
-         style={{ backgroundImage: "url('https://res.cloudinary.com/dk9cq2dqn/image/upload/v1739750150/about_nm8sqw.jpg')" }}>
+    <div className="relative overflow-hidden text-center py-20 px-4 flex justify-center items-center min-h-screen">
+      {/* Background photo: resized, modern format, and only loaded when the visitor scrolls near it
+          (as a CSS background it was a 2.6 MB original downloaded right away) */}
+      <Image
+        src="https://res.cloudinary.com/dk9cq2dqn/image/upload/v1739750150/about_nm8sqw.jpg"
+        alt=""
+        fill
+        sizes="100vw"
+        quality={60}
+        className="object-cover"
+      />
 
       {/* Schema Markup for Local Business */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
@@ -36,7 +46,7 @@ export default function ContactSection() {
         }) 
       }} />
 
-      <div className="bg-white p-12 rounded-lg shadow-lg w-full max-w-md">
+      <div className="relative z-10 bg-white p-12 rounded-lg shadow-lg w-full max-w-md">
         <h2 className="text-2xl font-bold mb-4">Bee You Nail & Spa</h2>
         
         {/* Address with "Get Directions" Button */}

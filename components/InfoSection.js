@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { BOOKING_URL } from "@/lib/links";
 
 export default function InfoSection() {
@@ -37,12 +38,17 @@ export default function InfoSection() {
           <article key={index} className="text-center block" aria-labelledby={`item-${index}`}>
             <Link href={item.link} passHref>
               <header>
-                <img
-                  src={item.image}
-                  alt={item.altText}
-                  className="w-full h-80 object-cover rounded-lg shadow-md"
-                  loading="lazy"
-                />
+                {/* next/image resizes the photo to the card size and serves WebP/AVIF */}
+                <div className="relative w-full h-80">
+                  <Image
+                    src={item.image}
+                    alt={item.altText}
+                    fill
+                    sizes="(min-width: 768px) 33vw, 100vw"
+                    quality={70}
+                    className="object-cover rounded-lg shadow-md"
+                  />
+                </div>
                 <h3 className="text-xl font-bold mt-4">
                   {item.icon} {item.title}
                 </h3>
